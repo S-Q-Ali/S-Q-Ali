@@ -37,7 +37,7 @@
 
 <img src="assets/status-window.svg" width="100%" alt="Solo Leveling Hunter Status Window &amp; 7-Axis Skill Radar"/>
 
-<sub>⚡ <b>SYSTEM TELEMETRY:</b> Hunter Rank <b>S-Rank (Monarch)</b> in <b>Video / AI Media Tools</b> (SFIA L7 (Set strategy)) — Updated 2026-12-01 across 26 public dungeons</sub>
+<sub>⚡ <b>SYSTEM TELEMETRY:</b> Hunter Rank <b>S-Rank (Monarch)</b> in <b>Video / AI Media Tools</b> (SFIA L7 (Set strategy)) — Updated 2026-12-02 across 26 public dungeons</sub>
 
 </div>
 
@@ -52,7 +52,7 @@
 |:---|:---:|:---:|:---|
 | **Video / AI Media Tools** | `S-Rank (Monarch)` | `6.6` | **L7 · Set strategy** |
 | **Frontend Developer** | `S-Rank (Monarch)` | `3.56` | **L7 · Set strategy** |
-| **AI Engineer** | `S-Rank (Monarch)` | `2.72` | **L6 · Initiate** |
+| **AI Engineer** | `S-Rank (Monarch)` | `2.73` | **L6 · Initiate** |
 | **Automation Engineer** | `S-Rank (Monarch)` | `2.64` | **L6 · Initiate** |
 | **Backend Developer** | `S-Rank (Monarch)` | `2.41` | **L6 · Initiate** |
 | **Full-Stack Developer** | `A-Rank (Elite)` | `1.69` | **L5 · Ensure** |
