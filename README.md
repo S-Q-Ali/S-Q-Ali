@@ -37,7 +37,7 @@
 
 <img src="assets/status-window.svg" width="100%" alt="Solo Leveling Hunter Status Window &amp; 7-Axis Skill Radar"/>
 
-<sub>⚡ <b>SYSTEM TELEMETRY:</b> Hunter Rank <b>S-Rank (Monarch)</b> in <b>Video / AI Media Tools</b> (SFIA L7 (Set strategy)) — Updated 2026-12-21 across 26 public dungeons</sub>
+<sub>⚡ <b>SYSTEM TELEMETRY:</b> Hunter Rank <b>S-Rank (Monarch)</b> in <b>Video / AI Media Tools</b> (SFIA L7 (Set strategy)) — Updated 2026-12-22 across 26 public dungeons</sub>
 
 </div>
 
@@ -50,13 +50,13 @@
 
 | Discipline | Hunter Rank | Resonance Index | SFIA 8 Responsibility |
 |:---|:---:|:---:|:---|
-| **Video / AI Media Tools** | `S-Rank (Monarch)` | `6.6` | **L7 · Set strategy** |
-| **Frontend Developer** | `S-Rank (Monarch)` | `3.57` | **L7 · Set strategy** |
-| **AI Engineer** | `S-Rank (Monarch)` | `2.71` | **L6 · Initiate** |
-| **Automation Engineer** | `S-Rank (Monarch)` | `2.63` | **L6 · Initiate** |
-| **Backend Developer** | `S-Rank (Monarch)` | `2.41` | **L6 · Initiate** |
-| **Full-Stack Developer** | `A-Rank (Elite)` | `1.69` | **L5 · Ensure** |
-| **Technical Writing** | `C-Rank (Skilled)` | `0.73` | **L3 · Apply** |
+| **Video / AI Media Tools** | `S-Rank (Monarch)` | `6.55` | **L7 · Set strategy** |
+| **Frontend Developer** | `S-Rank (Monarch)` | `3.53` | **L7 · Set strategy** |
+| **AI Engineer** | `S-Rank (Monarch)` | `2.67` | **L6 · Initiate** |
+| **Automation Engineer** | `S-Rank (Monarch)` | `2.59` | **L6 · Initiate** |
+| **Backend Developer** | `S-Rank (Monarch)` | `2.4` | **L6 · Initiate** |
+| **Full-Stack Developer** | `A-Rank (Elite)` | `1.67` | **L5 · Ensure** |
+| **Technical Writing** | `C-Rank (Skilled)` | `0.71` | **L3 · Apply** |
 
 **🗡️ S-Rank Evidence Dungeons (Video / AI Media Tools):**  
 [`Ask-The-Quran`](https://github.com/S-Q-Ali/Ask-The-Quran) · [`S-Q-TTS`](https://github.com/S-Q-Ali/S-Q-TTS) · [`S-Q-Ali`](https://github.com/S-Q-Ali/S-Q-Ali) · [`S-Q-Creator-Studio`](https://github.com/S-Q-Ali/S-Q-Creator-Studio) · [`flowpost-studio`](https://github.com/S-Q-Ali/flowpost-studio) · [`SnipVid`](https://github.com/S-Q-Ali/SnipVid) · [`Easy-Window`](https://github.com/S-Q-Ali/Easy-Window) · [`Portfolio`](https://github.com/S-Q-Ali/Portfolio)
