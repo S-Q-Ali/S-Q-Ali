@@ -1,16 +1,16 @@
 {
-  "generated_at": "2026-12-23T05:44:41Z",
+  "generated_at": "2026-12-24T05:47:38Z",
   "username": "S-Q-Ali",
   "analyzed_repos": 26,
   "top_skill": "Video / AI Media Tools",
   "overall_rank": "S",
   "scores": {
-    "Video / AI Media Tools": 170.31,
-    "Frontend Developer": 91.69,
-    "AI Engineer": 69.4,
-    "Automation Engineer": 67.28,
-    "Backend Developer": 62.39,
-    "Full-Stack Developer": 43.51,
+    "Video / AI Media Tools": 170.34,
+    "Frontend Developer": 91.71,
+    "AI Engineer": 69.43,
+    "Automation Engineer": 67.32,
+    "Backend Developer": 62.42,
+    "Full-Stack Developer": 43.53,
     "Technical Writing": 18.33
   },
   "indexes": {
@@ -190,7 +190,7 @@
     {
       "name": "Ask-The-Quran",
       "lang": "Vue",
-      "pushed_days": 35,
+      "pushed_days": 36,
       "AI Engineer": 0.0,
       "Frontend Developer": 0.46,
       "Backend Developer": 0.02,
@@ -202,7 +202,7 @@
     {
       "name": "S-Q-TTS",
       "lang": "JavaScript",
-      "pushed_days": 37,
+      "pushed_days": 38,
       "AI Engineer": 6.6,
       "Frontend Developer": 10.38,
       "Backend Developer": 2.79,
@@ -226,7 +226,7 @@
     {
       "name": "S-Q-Creator-Studio",
       "lang": "Python",
-      "pushed_days": 22,
+      "pushed_days": 23,
       "AI Engineer": 2.65,
       "Frontend Developer": 1.57,
       "Backend Developer": 3.02,
@@ -238,7 +238,7 @@
     {
       "name": "flowpost-studio",
       "lang": "Dart",
-      "pushed_days": 4,
+      "pushed_days": 5,
       "AI Engineer": 4.28,
       "Frontend Developer": 2.47,
       "Backend Developer": 2.99,
@@ -250,7 +250,7 @@
     {
       "name": "SnipVid",
       "lang": "TypeScript",
-      "pushed_days": 12,
+      "pushed_days": 0,
       "AI Engineer": 1.6,
       "Frontend Developer": 6.78,
       "Backend Developer": 2.78,
@@ -262,7 +262,7 @@
     {
       "name": "Easy-Window",
       "lang": "Rust",
-      "pushed_days": 6,
+      "pushed_days": 7,
       "AI Engineer": 2.4,
       "Frontend Developer": 1.79,
       "Backend Developer": 1.11,
@@ -274,7 +274,7 @@
     {
       "name": "Portfolio",
       "lang": "Python",
-      "pushed_days": 66,
+      "pushed_days": 67,
       "AI Engineer": 1.72,
       "Frontend Developer": 6.95,
       "Backend Developer": 2.32,
@@ -286,7 +286,7 @@
     {
       "name": "YouTube-Creator-Tool",
       "lang": "HTML",
-      "pushed_days": 82,
+      "pushed_days": 83,
       "AI Engineer": 0.42,
       "Frontend Developer": 3.65,
       "Backend Developer": 2.94,
@@ -298,7 +298,7 @@
     {
       "name": "Mis-Clear",
       "lang": "Python",
-      "pushed_days": 88,
+      "pushed_days": 89,
       "AI Engineer": 2.96,
       "Frontend Developer": 1.01,
       "Backend Developer": 3.72,
@@ -310,7 +310,7 @@
     {
       "name": "Lava",
       "lang": "HTML",
-      "pushed_days": 92,
+      "pushed_days": 93,
       "AI Engineer": 2.2,
       "Frontend Developer": 2.52,
       "Backend Developer": 0.66,
@@ -322,7 +322,7 @@
     {
       "name": "Editor-Agent",
       "lang": "Python",
-      "pushed_days": 112,
+      "pushed_days": 113,
       "AI Engineer": 5.28,
       "Frontend Developer": 2.31,
       "Backend Developer": 2.92,
@@ -334,7 +334,7 @@
     {
       "name": "Auto-Captions",
       "lang": "TypeScript",
-      "pushed_days": 118,
+      "pushed_days": 119,
       "AI Engineer": 2.8,
       "Frontend Developer": 1.99,
       "Backend Developer": 1.19,
@@ -346,7 +346,7 @@
     {
       "name": "Vid-Automator",
       "lang": "Python",
-      "pushed_days": 125,
+      "pushed_days": 126,
       "AI Engineer": 2.78,
       "Frontend Developer": 0.4,
       "Backend Developer": 2.18,
@@ -358,7 +358,7 @@
     {
       "name": "Right-Tool",
       "lang": "C#",
-      "pushed_days": 139,
+      "pushed_days": 140,
       "AI Engineer": 0.4,
       "Frontend Developer": 0.0,
       "Backend Developer": 1.73,
@@ -370,7 +370,7 @@
     {
       "name": "VideoKit-USERGUIDE",
       "lang": null,
-      "pushed_days": 164,
+      "pushed_days": 165,
       "AI Engineer": 0.4,
       "Frontend Developer": 0.0,
       "Backend Developer": 0.4,
@@ -382,7 +382,7 @@
     {
       "name": "FlowPostStudio-User-Guide",
       "lang": null,
-      "pushed_days": 171,
+      "pushed_days": 172,
       "AI Engineer": 0.8,
       "Frontend Developer": 0.4,
       "Backend Developer": 0.8,
@@ -394,7 +394,7 @@
     {
       "name": "AutoFlow-AI-Auto-VEO-Nano-Banana",
       "lang": null,
-      "pushed_days": 183,
+      "pushed_days": 184,
       "AI Engineer": 5.6,
       "Frontend Developer": 0.0,
       "Backend Developer": 0.0,
@@ -406,7 +406,7 @@
     {
       "name": "OTP-Extractor",
       "lang": "JavaScript",
-      "pushed_days": 446,
+      "pushed_days": 447,
       "AI Engineer": 0.0,
       "Frontend Developer": 1.75,
       "Backend Developer": 0.71,
@@ -418,7 +418,7 @@
     {
       "name": "Internship-Practice-Project",
       "lang": "JavaScript",
-      "pushed_days": 494,
+      "pushed_days": 495,
       "AI Engineer": 0.0,
       "Frontend Developer": 2.0,
       "Backend Developer": 1.19,
@@ -430,7 +430,7 @@
     {
       "name": "Internship",
       "lang": "JavaScript",
-      "pushed_days": 504,
+      "pushed_days": 505,
       "AI Engineer": 0.0,
       "Frontend Developer": 1.87,
       "Backend Developer": 0.94,
@@ -442,7 +442,7 @@
     {
       "name": "Sapphire_Demo",
       "lang": null,
-      "pushed_days": 505,
+      "pushed_days": 506,
       "AI Engineer": 0.0,
       "Frontend Developer": 0.0,
       "Backend Developer": 0.0,
@@ -454,7 +454,7 @@
     {
       "name": "JS-Basics-META",
       "lang": "JavaScript",
-      "pushed_days": 508,
+      "pushed_days": 509,
       "AI Engineer": 0.0,
       "Frontend Developer": 2.0,
       "Backend Developer": 1.2,
@@ -466,7 +466,7 @@
     {
       "name": "Web-Based-Projects",
       "lang": "CSS",
-      "pushed_days": 637,
+      "pushed_days": 638,
       "AI Engineer": 0.0,
       "Frontend Developer": 1.64,
       "Backend Developer": 0.65,
@@ -478,7 +478,7 @@
     {
       "name": "Harbor_Hero_Project",
       "lang": "C#",
-      "pushed_days": 684,
+      "pushed_days": 685,
       "AI Engineer": 0.0,
       "Frontend Developer": 0.0,
       "Backend Developer": 0.68,
@@ -490,7 +490,7 @@
     {
       "name": "BuyYours-ECommerce-Website",
       "lang": "JavaScript",
-      "pushed_days": 837,
+      "pushed_days": 838,
       "AI Engineer": 0.4,
       "Frontend Developer": 4.78,
       "Backend Developer": 1.16,
