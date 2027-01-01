@@ -37,7 +37,7 @@
 
 <img src="assets/status-window.svg" width="100%" alt="Solo Leveling Hunter Status Window &amp; 7-Axis Skill Radar"/>
 
-<sub>⚡ <b>SYSTEM TELEMETRY:</b> Hunter Rank <b>S-Rank (Monarch)</b> in <b>Video / AI Media Tools</b> (SFIA L7 (Set strategy)) — Updated 2026-12-31 across 26 public dungeons</sub>
+<sub>⚡ <b>SYSTEM TELEMETRY:</b> Hunter Rank <b>S-Rank (Monarch)</b> in <b>Video / AI Media Tools</b> (SFIA L7 (Set strategy)) — Updated 2027-01-01 across 26 public dungeons</sub>
 
 </div>
 
@@ -50,12 +50,12 @@
 
 | Discipline | Hunter Rank | Resonance Index | SFIA 8 Responsibility |
 |:---|:---:|:---:|:---|
-| **Video / AI Media Tools** | `S-Rank (Monarch)` | `6.53` | **L7 · Set strategy** |
-| **Frontend Developer** | `S-Rank (Monarch)` | `3.52` | **L7 · Set strategy** |
-| **AI Engineer** | `S-Rank (Monarch)` | `2.65` | **L6 · Initiate** |
-| **Automation Engineer** | `S-Rank (Monarch)` | `2.57` | **L6 · Initiate** |
-| **Backend Developer** | `S-Rank (Monarch)` | `2.37` | **L6 · Initiate** |
-| **Full-Stack Developer** | `A-Rank (Elite)` | `1.66` | **L5 · Ensure** |
+| **Video / AI Media Tools** | `S-Rank (Monarch)` | `6.41` | **L7 · Set strategy** |
+| **Frontend Developer** | `S-Rank (Monarch)` | `3.46` | **L7 · Set strategy** |
+| **AI Engineer** | `S-Rank (Monarch)` | `2.64` | **L6 · Initiate** |
+| **Automation Engineer** | `S-Rank (Monarch)` | `2.55` | **L6 · Initiate** |
+| **Backend Developer** | `S-Rank (Monarch)` | `2.32` | **L6 · Initiate** |
+| **Full-Stack Developer** | `A-Rank (Elite)` | `1.62` | **L5 · Ensure** |
 | **Technical Writing** | `C-Rank (Skilled)` | `0.69` | **L3 · Apply** |
 
 **🗡️ S-Rank Evidence Dungeons (Video / AI Media Tools):**  
